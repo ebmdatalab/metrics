@@ -189,9 +189,10 @@ The default credentials are `admin`/`admin`; Grafana asks you to change these wh
 1. Click the "Add new data source" button.
 1. Choose PostgreSQL.
 1. In the form that appears:
-   1. Enter the host URL:
-      the server address is the service name;
-      refer to `docker-compose.yaml` if needed.
+   1. Enter the host URL.
+      This is likely `db:5432`
+      since we're connecting from one container service to another.
+      But refer to `docker-compose.yaml` if needed.
    1. Use the username and password from `init.sql` for `grafanareader`.
       (*This mimics how production works,
       with a read-only user for reading metrics data.*)
