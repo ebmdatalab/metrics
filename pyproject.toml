@@ -19,7 +19,7 @@ dependencies = [
   "slack-bolt",
   "sqlalchemy[postgresql-psycopgbinary,asyncio]",
   "structlog",
-  "sentry-sdk",
+  "sentry-sdk<3",  # Keep v2 event scrubbing until data collection is configured for v3.
 ]
 
 [project.urls]
