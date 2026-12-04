@@ -30,6 +30,7 @@ class Cron:
         init(
             dsn=os.environ.get("SENTRY_DSN"),
             integrations=[LoggingIntegration(level=None, event_level=logging.ERROR)],
+            attach_stacktrace=False,
         )
 
     def get_monitor(self, modname):
