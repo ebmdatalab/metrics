@@ -1,8 +1,10 @@
+import logging
 import os
 
 from sentry_sdk import capture_exception, init
 from sentry_sdk.crons import capture_checkin
 from sentry_sdk.crons.consts import MonitorStatus
+from sentry_sdk.integrations.logging import LoggingIntegration
 
 
 _MONITOR_CONFIG = {
@@ -27,6 +29,7 @@ class Cron:
     def __init__(self):
         init(
             dsn=os.environ.get("SENTRY_DSN"),
+            integrations=[LoggingIntegration(level=None, event_level=logging.ERROR)],
         )
 
     def get_monitor(self, modname):
