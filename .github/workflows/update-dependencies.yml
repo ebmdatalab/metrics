@@ -16,6 +16,7 @@ jobs:
       with:
         python-version: "3.12"
         install-just: true
+        install-uv: true
 
     - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
       id: generate-token
