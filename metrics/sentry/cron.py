@@ -29,7 +29,11 @@ class Cron:
     def __init__(self):
         init(
             dsn=os.environ.get("SENTRY_DSN"),
+            # Send ERROR and higher as events for triage,
+            # keep INFO and higher as breadcrumbs for context,
+            # and leave standalone Sentry Logs disabled.
             integrations=[LoggingIntegration(level=None, event_level=logging.ERROR)],
+            # Keep automatic stack traces off for plain log events
             attach_stacktrace=False,
         )
 
