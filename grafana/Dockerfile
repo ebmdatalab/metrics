@@ -1,4 +1,4 @@
-FROM grafana/grafana-enterprise:latest@sha256:06f65b30ff6513f55316beb6ff3e22d0132189297032ada2dfdc116f95663a60
+FROM grafana/grafana-enterprise:latest@sha256:dbaedd1c24b184e4e2cb3838a6da6b0d6800df7b5c7e5314b7ebdf144f8a9f14
 
 # hadolint ignore=DL3066
 USER grafana
