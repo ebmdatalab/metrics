@@ -213,9 +213,9 @@ The default credentials are `admin`/`admin`; Grafana asks you to change these wh
 
 ### Adding a dashboard
 1. Go to the [production dashboard](https://dashboards.opensafely.org/dashboards) that you want to copy.
-2. Go to the "share" icon on the top row and to the "Export" tab.
-3. Select "Export for sharing externally" and "Save to file".
-4. Go to your local Grafana and [import](https://dashboards.opensafely.org/dashboards) the dashboard (you need to explicitly set the datasource).
+2. Go to the down-arrow icon in the top right, just below the "Edit" button.
+3. Select "Export as code" and "Download file".
+4. Go to your local Grafana and [import](https://dashboards.opensafely.org/dashboards) the dashboard. You'll need to change the datasource name - go to Grafana and then Connections > Data sources, and copy the name from there.
 
 ## Running metrics tasks
 

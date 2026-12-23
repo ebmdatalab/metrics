@@ -15,7 +15,7 @@ GITHUB_OS_TOKEN=
 #  * channels:history
 #  * groups:history
 #  * im:history
-#  * npim:history
+#  * mpim:history
 SLACK_SIGNING_SECRET=
 SLACK_TOKEN=
 

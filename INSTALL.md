@@ -30,6 +30,14 @@ It is assigned to a single organisation and should have the following *read-only
 * *all repositories* owned by the organisation with the following permissions:
 Codespaces and Metadata
 
+`SLACK_SIGNING_SECRET` is from the Slack metrics bot. Find the app listed on https://api.slack.com/apps and it's at Settings > Basic information > Signing secret.
+
+`SLACK_TECH_SUPPORT_CHANNEL_ID` is from Slack itself. Got to the tech support channel, click ⋮ (top right) > Copy > Copy link. It's the last part of that URL.
+
+`SLACK_TOKEN` is the Slack bot OAuth token for the Slack app, and begins `xoxb-`. Find the app listed on https://api.slack.com/apps and it's at Features > OAuth & permissions > OAuth tokens > Bot user OAuth token.
+
+For the bot tokens above, the relevant one is the Metrics collector (dev) app when developing, or Bennett Bot app for production.
+
 ## Disable checks
 Dokku performs health checks on apps during deploy by sending requests to port 80.
 This tool isn't a web app so it can't accept requests on a port.
