@@ -64,6 +64,7 @@ SlackTechSupport = Table(
     "slack_tech_support",
     metadata,
     Column("time", TIMESTAMP(timezone=True), primary_key=True),
-    Column("name", Text, primary_key=True),
-    Column("value", Integer),
+    Column("has_reaction_check_mark", Boolean),
+    Column("has_reaction_eyes", Boolean),
+    Column("name", Text),
 )
